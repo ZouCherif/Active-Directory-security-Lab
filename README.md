@@ -14,6 +14,14 @@
 
 ---
 
+## Start here
+
+- [Lab architecture](#2-initial-architecture) and [security weaknesses](#6-security-weaknesses-identified).
+- [Defensive redesign and hardening](#7-defensive-redesign-implementation--hardening).
+- [Detection opportunities](#9-detection-opportunities) and [validation scope](#10-before-vs-after-hardening--implementation--validation).
+
+The original offensive screenshots are retained; defensive changes are documented retrospectively. For my newer infrastructure and monitoring work, see [SOC Engineering Lab](https://github.com/ZouCherif/SOC-Engineering-Lab).
+
 ## 1. Project Overview
 
 The objective was to build a small enterprise-like Active Directory environment, deliberately introduce several weaknesses, compromise it from an external attacker position, and then implement and test defensive controls.
